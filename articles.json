@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 19:05 UTC",
+ "generated": "2026-12-17 22:51 UTC",
  "primary": [
   {
    "title": "Rapid Mapping activation EMSR927 — Flood in Nepal",
@@ -74,18 +74,18 @@
    "date": "07 Dec 2026"
   },
   {
-   "title": "Disaster in the Himalayas: 'Everything is just flat'",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcldLeFhDTmowcms5aFNJeWtqSHBZTUhIZWlnQnZmckE5dmRMWmxfZS1mb0ZxZHRITmZoaFc2YnJmN2d1RDRlYkJxYWZaTjI5d2xHZnd5dmJpSnh0YUFtaFhLUTB1VjNwdVBUMTZ6cVRORmJtYy1tTk9fVWZRU2RhYmkxYy1RSzVQSUE?oc=5",
-   "org": "DW.com",
-   "note": "",
-   "date": "17 Dec 2026"
-  },
-  {
    "title": "Weeks before Nepal’s deadly flood, a mountainside was already trembling",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaEhlTnE5X2tVazFqWklvRmFGRW1oQ1ZqZWZJMkE4VEVlUl9hUy15SE10dG5HWHltbmtVRWdROF9pWU1yQlFwQW9LdlR2TXRmQTJlX3c5TC15RVZQSDU4SW44VWFoazZ6cVRzdVY2SjBxc0JIZUcxbXVYNEtCZ21ndzluOG92SFZHZmxnbzV5VFdpM0Q5NE85cEFSeFRPTmJXc05OanBsWEpGQQ?oc=5",
    "org": "Earth.com",
    "note": "",
    "date": "14 Dec 2026"
+  },
+  {
+   "title": "Disaster in the Himalayas: 'Everything is just flat'",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcldLeFhDTmowcms5aFNJeWtqSHBZTUhIZWlnQnZmckE5dmRMWmxfZS1mb0ZxZHRITmZoaFc2YnJmN2d1RDRlYkJxYWZaTjI5d2xHZnd5dmJpSnh0YUFtaFhLUTB1VjNwdVBUMTZ6cVRORmJtYy1tTk9fVWZRU2RhYmkxYy1RSzVQSUE?oc=5",
+   "org": "DW.com",
+   "note": "",
+   "date": "17 Dec 2026"
   },
   {
    "title": "Nepal declares dead thousands missing since August floods",
@@ -151,6 +151,13 @@
    "date": "08 Dec 2026"
   },
   {
+   "title": "Everyday life without them: 100 days later, kin await word on missing family in Nepal floods",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGlzYTY2RzVCaDVrdTBueDRsUXo2aDhmNlNyX3B5UU9OQm9tYUFNdmt1OHRfMzgyamNDN09leWp0cnJVSXpJYldKcEY5bWZDUDZENW9qdktMelZOcm5BZEJRMFRPYkJfUGJraG9GdElLeElQZVFoWVdIY2F0THRnQTN3NVpONkdZdkF2ZldiaUl0LUVodXNwVGU2UdIBogFBVV95cUxOelFSYmUxMnJkeVJ0RjFzd0s4M2tyaVR3TkxYN2F5elYtRUxIWFprODR2ZmFQQnhHaVdFZVQ0a2hIOEdKZTdiWlJ5dmhJc0ZrUjFYY2ladml2TEwtNGIyTnU4VkhYaVRHSkU0Rmhub0JvODZDUkVpYXBUZGlCWkhUWFFab3FZMEs1QUpIT0V4NUdWQWh4d21feldnSDQ4Y3hMZ0E?oc=5",
+   "org": "The Indian Express",
+   "note": "",
+   "date": "04 Dec 2026"
+  },
+  {
    "title": "When floods cut off access to hospitals, a tent-based medical camp kit kept care close to home",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZE55RGpXclJvekdwWjhPMzF4bWl3UVN1cDItcnE2dDNJQ3JudDRaVWNkRlhJUC1kaTV1QTBTYXlMaGI5UjE4cWpta0NwN1hINzRZaWJ1MjBSNTdRLThaa3BfekV0TXNlNHRIczMwaFhBN2VqRVZnZzB6bEdzeldtWUtXQlFVekl4dndpZzdfSFpJek5fV180Z3ZsVW1ITGdtbFZudllBYzFmS0V2U2JucGVKbnZTUFlnVC1ZRmtkN2ZGakJiWXRmeTlzdGVYRGp1cDRWYlFNQQ?oc=5",
    "org": "World Health Organization (WHO)",
@@ -170,13 +177,6 @@
    "org": "朝日新聞",
    "note": "",
    "date": "15 Dec 2026"
-  },
-  {
-   "title": "Nepal minister visits flood-hit Rasuwa district to assess recovery efforts",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3hvMldhOGdJb0QtOU5PYlRmUmZqQmIyTWxmQlZiM2NHSnpvRDYwbldJNExQRjA2VEJHNlFxZ05Bbm9NZDRfS1ZCU0U2enBqZV9rbjhvdnFlQzA4NS1PUkZXaHAyMkRxeXhrajZ3aVJHWkJ1R0t1c1JrTkJHVHhwWjdyWk5GbnBldUpxd3E4aHdYQkR0R1hRZG83VnZ2cHAwYTZuU1ZqaW9sejR0NGfSAbMBQVVfeXFMTWhQSnNSenFnZWI1ckVvRUlId2ZDMTV2bmV0UVVSa1NSY2NDTjU5cVBMbWdJS2ZBcnFPWjE0alJJa0tiTWIzeFNxUEJIaGVlV0tzZm1sRnpVdl9pTnoyLV9aNDVrbXh2SEI2OGxRcVA3QjhuU2l4T3l4UzBnV0pMdkVGTVRjZjExX2V3T1lMX09yc25Bb0tvZWhrUm1ObmFDVlgzbXJFbGVYYlp6LVN1bFVVZUU?oc=5",
-   "org": "ThePrint",
-   "note": "",
-   "date": "13 Dec 2026"
   }
  ]
 }
